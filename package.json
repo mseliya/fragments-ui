@@ -16,5 +16,8 @@
   "license": "ISC",
   "dependencies": {
     "oidc-client-ts": "^3.3.0"
+  },
+  "devDependencies": {
+    "parcel": "^2.15.4"
   }
 }
