@@ -1,0 +1,20 @@
+{
+  "name": "ccp566-seliya_marahatta_129009239-fragments-ui",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Fragments UI testing web app",
+  "scripts": {
+    "start": "parcel index.html --port 1234",
+    "build": "parcel build index.html --dist-dir dist",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+[URL]"
+  },
+  "author": "Seliya Marahatta",
+  "license": "ISC",
+  "dependencies": {
+    "oidc-client-ts": "^3.3.0"
+  }
+}
